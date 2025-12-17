@@ -1,0 +1,61 @@
+.newsletter{
+    /* background-color: red; */
+    height: 42vh;
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0px 130px ;
+    margin-bottom: 130px;
+    background: linear-gradient(180deg,#fed1ff 0%, #e1ffea22 60%);
+    gap: 20px;
+
+}
+
+.newsletter h1{
+    color: #454545;
+    font-size: 30px;
+    font-weight: 400px;
+
+}
+
+.newsletter p{
+    color: #454545;
+    font-size: 12px;
+}
+
+.newsletter div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 440px ;
+    height: 40px;
+background-color: white;
+border-radius: 80px;
+border: 1px solid #e3e3e3;
+
+}
+
+.newsletter input{
+    width: 400px;
+    margin-left: 15px;
+    border: none;
+    outline: none;
+    color: #636363;
+    font-family: poppins;
+    font-size: 15px;
+
+}
+
+.newsletter div button{
+width:120px;
+height: 40px;
+border-radius: 80px;
+background: black;
+color: white;
+font-size: 12px;
+cursor: pointer;
+ 
+}
