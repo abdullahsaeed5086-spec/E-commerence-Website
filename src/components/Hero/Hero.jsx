@@ -11,7 +11,7 @@ const Hero = () => {
 <div>
     <div className="hero-hand-icon">
         <p>new</p>
-        <img style={{height:"50px", width:"50px"}} src={hand_icon} alt="" />
+  <img src={hand_icon} alt="" />
     </div>
 
     <p>Collections</p>
@@ -26,8 +26,7 @@ const Hero = () => {
 
 
       <div className="hero-right">
-<img style={{height:"380px", width:"270px", paddingTop:"30px"}} src={hero_image} alt="" />
-      </div>
+<img src={hero_image} alt="" />      </div>
     </div>
   )
 }
